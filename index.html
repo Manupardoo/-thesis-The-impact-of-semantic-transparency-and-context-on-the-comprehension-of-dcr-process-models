@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DCR Comprehension Study</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+
+      <h1>DCR Graph Comprehension Study</h1>
+      <p class="hint">
+        Please fill in the following information before starting the questionnaire.
+        All data is collected anonymously.
+      </p>
+
+      <!-- PARTICIPANT FORM -->
+      <form action="questionnaire.php" method="POST">
+
+        <!-- Participant code -->
+        <label class="label">Participant code</label>
+        <input
+          type="text"
+          name="participant_code"
+          placeholder="e.g. P01"
+          required
+        />
+
+        <!-- Age range -->
+        <label class="label">Age range</label>
+        <select name="age_range" required>
+          <option value="">Select</option>
+          <option value="18-25">18–25</option>
+          <option value="26-35">26–35</option>
+          <option value="36+">36+</option>
+        </select>
+
+        <!-- Field of study -->
+        <label class="label">Field of study</label>
+        <select name="field_of_study" required>
+          <option value="">Select</option>
+          <option value="Computer Science / IT">Computer Science / IT</option>
+          <option value="Engineering (non-CS)">Engineering (non-CS)</option>
+          <option value="Natural Sciences">Natural Sciences</option>
+          <option value="Social Sciences / Humanities">Social Sciences / Humanities</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <!-- Prior experience -->
+        <label class="label">Prior experience with process models (e.g. BPMN, DCR)</label>
+        <select name="prior_experience" required>
+          <option value="">Select</option>
+          <option value="none">None</option>
+          <option value="some">Some</option>
+          <option value="extensive">Extensive</option>
+        </select>
+
+        <!-- Vision correction -->
+        <label class="label">Vision correction</label>
+        <select name="vision_correction" required>
+          <option value="">Select</option>
+          <option value="none">None</option>
+          <option value="glasses">Glasses</option>
+          <option value="contacts">Contact lenses</option>
+        </select>
+
+        <button type="submit" class="btn">
+          Start questionnaire
+        </button>
+
+      </form>
+
+    </div>
+  </div>
+
+</body>
+</html>
