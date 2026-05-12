@@ -17,8 +17,8 @@ $participantid = isset($_GET['participantid']) ? (int)$_GET['participantid'] : 0
     .scale { display:grid; grid-template-columns: repeat(8, 56px); gap:8px; }
     .opt { display:grid; justify-items:center; border:1px solid #ccc; padding:10px 0; border-radius:8px; background:#fff; }
     .opt input { transform: scale(1.2); }
-    .examples { display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; margin:12px 0 6px; }
-    .examples img { width:100%; height:auto; border:1px solid #ddd; border-radius:10px; background:#fff; }
+    .examples { display:grid; grid-template-columns: repeat(2, 1fr); gap:12px; margin:12px 0 6px; }
+    .examples img { width:200%; height: 200px;; border:1px solid #ddd; border-radius:10px; background:#fff; }
     .err { color:#b00020; margin:10px 0; }
     .tlxTop { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
     .badge { display:inline-block; padding:6px 10px; border-radius:999px; background:#eee; font-weight:600; }

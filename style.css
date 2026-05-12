@@ -208,7 +208,7 @@ body.page-questionnaire { overflow: hidden; }
   margin: 12px 0 6px;
 }
 .page-tlx .examples img {
-  width: 100%;
+  width: 200%;
   height: auto;
   border: 1px solid #ddd;
   border-radius: 10px;

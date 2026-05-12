@@ -2,9 +2,9 @@ const PARTICIPANTID = window.PARTICIPANTID ?? null;
 
 // 1 image per notation (ex2/ex3 will be hidden automatically)
 const NOTATIONS = [
-  { id: 1, name: "Notation 1", examples: ["images/notation1.svg"] },
-  { id: 2, name: "Notation 2", examples: ["images/notation2.svg"] },
-  { id: 3, name: "Notation 3", examples: ["images/notation3.svg"] },
+  { id: 1, name: "Notation 1", examples: ["images/notation1.png"] },
+  { id: 2, name: "Notation 2", examples: ["images/notation2.png"] },
+  { id: 3, name: "Notation 3", examples: ["images/notation3.png"] },
 ];
 
 const elProgress = document.getElementById("progress");
